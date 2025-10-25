@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+#tasklist::-webkit-scrollbar {
+  display: none;
+}
+
+/* For Firefox */
+#tasklist {
+  scrollbar-width: none; 
+  -ms-overflow-style: none; 
+}
